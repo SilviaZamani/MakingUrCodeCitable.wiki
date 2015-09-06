@@ -45,6 +45,14 @@ Researchers suggest that DOI to makes something "citable". Digital Object Identi
 What is Zenodo?
 
 Zenodo is a new repository for research results that came online this May. It is the child of the Openair initiative, a European portal for open access research.
+Zenodo is an open repository for scientific data based at CERN in Swizerland. Zenodo facilitates researchers to share and preserve any research outputs in any size, any format and from any science. Zenodo also mints DOIs.
+
+Setup:
+
+* Sign up for zenodo
+* Log in and go your profile
+* Click personal access tokens and grab one.
+Then add the following line to your profile. You can also pass this explicitly to every function, but exposing the token will compromise your account.
 
 Choose your repository:
 
