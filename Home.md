@@ -57,25 +57,36 @@ Then add the following line to your profile. You can also pass this explicitly t
 Choose your repository:
 
 Repositories are the most basic element of GitHub. They’re easiest to imagine as your project’s folder. The first step in creating a DOI is to select the repository you want to archive in Zenodo. To do so, head over to your profile and click the Repositories tab.
-![](desktop/silv/wiki/1.PNG)
+
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUU2t2LXkxNkxxSVU)
 
 Login to Zenodo:
 
 Next, head over to Zenodo and click the Sign In button at the top right of the page, which gives you an option to login with your GitHub account.
 
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUd1p3UU9wOTUzUU0)
+
 Zenodo will redirect you back to GitHub to ask for your permission to share your email address and the ability to configure webhooks on your repositories. Go ahead and click Authorize application to give Zenodo the permissions it needs.
+
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiULUtKVFQxSTRDWWM)
 
 Pick the repository you want to archive:
 
 At this point, you’ve authorized Zenodo to configure the repository webhooks needed to allow for archiving and DOI-issuing. To enable this functionality, simply click the On toggle button next to your repository (in this case My-Awesome-Science-Software).
 
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUY3l2VFJUeHZUanM)
+
 Check repository settings:
 
 By enabling archiving in Zenodo, you have set up a new webhook on your repository. Click the settings icon  in your repository, and then click ‘Webhooks & Services’ in the left-hand menu. You should see something like the image below, which shows a new webhook configured to send messages to Zenodo.
 
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUNkpxOUMxTEMxVTQ)
+
 Create a new release:
 
 By default, Zenodo takes an archive of your GitHub repository each time you create a new Release. To test this out, head back to the main repository view and click on the releases header item.
+
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUZEZMTVl3czdSb1E)
 
 Unless you’ve created releases for this repository before, you will be asked to Create a new release. Go ahead and click this button and fill in the new release form.
 
