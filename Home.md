@@ -90,11 +90,18 @@ By default, Zenodo takes an archive of your GitHub repository each time you crea
 
 Unless you’ve created releases for this repository before, you will be asked to Create a new release. Go ahead and click this button and fill in the new release form.
 
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUcGNHVnFJNkNRZXM)
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUVmd6RF9oTnFtNDg)
+
 If this is the first release of your code then you should give it a version number of 1.0. Fill in any release notes and click the Publish release button.
+
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUNGJ3RmZTTEJMZTA)
 
 Checking everything has worked:
 
 Creating a new release will trigger Zenodo into archiving your repository. You can confirm that this process took place by click the Upload tab in your Zenodo profile. You should see a new upload in the right-hand panel.
+
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUdE96dnNVV2d6ck0)
 
 Minting a DOI:
 
@@ -102,6 +109,10 @@ Before Zenodo can issue a DOI for your repository, you will need to provide some
 
 Once you’re happy with the description of your software, click the Submit button at the bottom of the Zenodo form, and voilà, you’ve just made a shiny new DOI for your GitHub repo!
 
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUVEV6cXc1MkFmbUU)
+
 Finishing up:
 
 Back on your Zenodo GitHub page you should now see your repository listed with a shiny new badge showing your new DOI!
+
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiURDdzZnl1aUt1R2c)
