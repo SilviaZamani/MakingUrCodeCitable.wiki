@@ -95,7 +95,7 @@ Unless you’ve created releases for this repository before, you will be asked t
 
 If this is the first release of your code then you should give it a version number of 1.0. Fill in any release notes and click the Publish release button.
 
-![](https://drive.google.com/open?id=0Bz6vFX1vBdiUNGJ3RmZTTEJMZTA)
+![](https://drive.google.com/open?id=0Bz6vFX1vBdiUWVZKbUhnVVYxeG8)
 
 Checking everything has worked:
 
